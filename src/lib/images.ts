@@ -23,6 +23,8 @@ const IDS = {
   tradesWorker: "photo-1621905251189-08b45d6a269e", // tradesperson at work
   glassBuilding: "photo-1487958449943-2429e8be8625", // modern commercial glass building
   commercialStrip: "/accueil/facade-commerciale.webp", // two-storey commercial building, supplied by the owner
+  heritageSite: "/accueil/chantier-patrimonial.webp", // stone building with a steel addition going up, supplied by the owner
+  renovatedHall: "/accueil/hall-renove.webp", // renovated atrium in stone, brick and wood, supplied by the owner
   kitchenMarble: "photo-1556911220-bff31c812dba", // renovated marble kitchen
   livingStairs: "photo-1600566753086-00f18fb6b3ea", // open living room with staircase
   woodHouse: "photo-1600566753190-17f0baa2a6c3", // modern timber-clad house

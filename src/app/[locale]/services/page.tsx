@@ -5,6 +5,7 @@ import { getDictionary } from "@/lib/i18n/dictionaries";
 import { PageHero } from "@/components/PageHero";
 import { ServiceDetail } from "@/components/services/ServiceDetail";
 import { CTASection } from "@/components/CTASection";
+import { IMAGES } from "@/lib/images";
 
 export async function generateMetadata({
   params,
@@ -32,6 +33,7 @@ export default async function ServicesPage({
         eyebrow={dict.services.heroEyebrow}
         title={dict.services.heroTitle}
         subtitle={dict.services.heroSubtitle}
+        imageId={IMAGES.heritageSite}
       />
       {dict.services.list.map((_, i) => (
         <ServiceDetail key={i} locale={locale as Locale} dict={dict} index={i} />

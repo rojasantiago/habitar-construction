@@ -24,9 +24,9 @@ export function PageHero({
         fill
         priority
         sizes="100vw"
-        className="object-cover opacity-40"
+        className="object-cover opacity-75"
       />
-      <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/80 to-navy-950/60" />
+      <div className="absolute inset-0 bg-gradient-to-t from-navy-950 via-navy-950/60 to-navy-950/40" />
       <div className="bg-grid absolute inset-0 opacity-30" />
       <div className="absolute -top-24 right-0 h-72 w-72 rounded-full bg-orange-500/20 blur-3xl" />
 

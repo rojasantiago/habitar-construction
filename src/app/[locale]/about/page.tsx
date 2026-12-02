@@ -8,6 +8,7 @@ import { ValuesGrid } from "@/components/about/ValuesGrid";
 import { StatsBanner } from "@/components/about/StatsBanner";
 import { LicenceScope } from "@/components/about/LicenceScope";
 import { CTASection } from "@/components/CTASection";
+import { IMAGES } from "@/lib/images";
 
 export async function generateMetadata({
   params,
@@ -35,6 +36,7 @@ export default async function AboutPage({
         eyebrow={dict.about.heroEyebrow}
         title={dict.about.heroTitle}
         subtitle={dict.about.heroSubtitle}
+        imageId={IMAGES.renovatedHall}
       />
       <Story dict={dict} />
       <LicenceScope dict={dict} />
