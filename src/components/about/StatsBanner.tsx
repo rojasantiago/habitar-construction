@@ -22,14 +22,14 @@ export function StatsBanner({ dict }: { dict: Dictionary }) {
             {dict.about.statsTitle}
           </h2>
         </Reveal>
-        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-4">
+        <div className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-5">
           {dict.about.stats.map((stat, i) => (
             <Reveal
               key={stat.label}
               delay={i * 80}
               className="flex flex-col items-center gap-2 text-center"
             >
-              <p className="font-display text-4xl font-bold text-orange-500 sm:text-5xl">
+              <p className="font-display text-3xl font-bold text-orange-500 sm:text-4xl">
                 {stat.value}
               </p>
               <p className="text-sm text-slate-300">{stat.label}</p>

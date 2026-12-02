@@ -6,8 +6,10 @@ import type { Dictionary } from "../types";
  * La licence RBQ 5763-1392-01 comprend les sous-catégories d'entrepreneur
  * général 1.2 et 1.3 : le site peut donc dire « entrepreneur général ». Elle ne
  * comprend pas 1.1.1 ni 1.1.2, et l'entreprise n'est pas accréditée GCR : le site
- * n'offre donc aucune construction résidentielle neuve. La construction clé en
- * main est commerciale ; au résidentiel, c'est de la rénovation. La Loi sur la
+ * n'offre donc aucune construction résidentielle neuve visée par le plan de
+ * garantie. La construction clé en main est commerciale ou multilogement
+ * (immeubles locatifs de 6 logements et plus) ; pour le reste du
+ * résidentiel, c'est de la rénovation. La Loi sur la
  * protection du consommateur juge l'impression générale que dégage une page,
  * pas seulement ses mots. C'est la soumission écrite qui fixe la portée exacte
  * de chaque contrat.
@@ -21,7 +23,7 @@ const fr: Dictionary = {
   meta: {
     titleSuffix: "Habitar Construction",
     defaultDescription:
-      "Habitar Construction — entrepreneur général du Grand Montréal : gestion de projet, construction commerciale clé en main, rénovation résidentielle et commerciale. Entreprise familiale depuis 2018, licence RBQ 5763-1392-01.",
+      "Habitar Construction - entrepreneur général du Grand Montréal : gestion de projet, construction clé en main (commerciale et multilogement locatif), rénovation résidentielle et commerciale. Entreprise familiale depuis 2018, licence RBQ 5763-1392-01.",
   },
   nav: {
     home: "Accueil",
@@ -39,7 +41,7 @@ const fr: Dictionary = {
     companyTitle: "Entreprise",
     contactTitle: "Contact",
     hours: "Heures d'ouverture",
-    hoursValue: "Lun – Ven : 7h00 – 17h00",
+    hoursValue: "Lun - Ven : 7h00 - 17h00",
     rights: "Tous droits réservés.",
   },
   common: {
@@ -54,7 +56,7 @@ const fr: Dictionary = {
     rbqLicense: "Licence RBQ : 5763-1392-01",
   },
   home: {
-    heroEyebrow: "Entrepreneur général — résidentiel & commercial",
+    heroEyebrow: "Entrepreneur général - résidentiel & commercial",
     heroTitle: "Votre projet, livré",
     heroHighlight: "comme promis.",
     heroSubtitle:
@@ -67,7 +69,8 @@ const fr: Dictionary = {
       "Entrepreneur général",
       "Entreprise familiale depuis 2018",
       "Gestion de projet",
-      "Construction commerciale clé en main",
+      "Construction clé en main",
+      "Immeubles locatifs de 6 logements et plus",
       "Rénovation résidentielle et commerciale",
       "Recommandé de bouche à oreille",
       "Soumission gratuite",
@@ -75,12 +78,13 @@ const fr: Dictionary = {
     ],
     badgeValue: "2018",
     badgeLabel: "en affaires depuis",
-    // Les quatre temps d'un chantier, en mots qu'un propriétaire reconnaît.
+    // Les cinq temps d'un chantier, en mots qu'un propriétaire reconnaît.
     stats: [
       { value: "Terrain", label: "excavation, nivellement et fondation" },
       { value: "Structure", label: "charpente, toiture et ouvrages de béton" },
       { value: "Enveloppe", label: "isolation, revêtement, portes et fenêtres" },
       { value: "Finition", label: "céramique, armoires, comptoirs et retouches" },
+      { value: "Extérieur", label: "pavage, pavé uni, clôtures et aménagement du terrain" },
     ],
     servicesEyebrow: "Ce que nous offrons",
     servicesTitle: "Des services complets, une seule équipe",
@@ -89,7 +93,7 @@ const fr: Dictionary = {
     whyEyebrow: "Pourquoi Habitar",
     whyTitle: "Un partenaire fiable du premier coup de pelle à la remise des clés",
     whySubtitle:
-      "La plupart des chantiers dérapent aux jonctions : entre l'excavateur et le coffreur, entre le couvreur et le finisseur. Comme entrepreneur général, nous coordonnons tous les corps de métier — la jonction cesse d'être votre problème.",
+      "La plupart des chantiers dérapent aux jonctions : entre l'excavateur et le coffreur, entre le couvreur et le finisseur. Comme entrepreneur général, nous coordonnons tous les corps de métier - la jonction cesse d'être votre problème.",
     whyItems: [
       {
         title: "Une entreprise de famille",
@@ -104,7 +108,7 @@ const fr: Dictionary = {
       {
         title: "Une soumission expliquée",
         description:
-          "Une soumission écrite et ferme, que nous prenons le temps de vous expliquer avant que vous signiez. Ce qui est compris et ce qui ne l'est pas est écrit noir sur blanc, et tout ajout passe par un avenant signé avant les travaux — jamais découvert sur la facture finale.",
+          "Une soumission écrite et ferme, que nous prenons le temps de vous expliquer avant que vous signiez. Ce qui est compris et ce qui ne l'est pas est écrit noir sur blanc, et tout ajout passe par un avenant signé avant les travaux - jamais découvert sur la facture finale.",
       },
       {
         title: "Un chantier tenu",
@@ -123,17 +127,17 @@ const fr: Dictionary = {
       {
         title: "Soumission",
         description:
-          "Une soumission claire, que nous passons avec vous. Nous reprenons chaque élément ensemble — les travaux compris, ceux qui ne le sont pas, l'échéancier — pour qu'il ne reste aucune zone floue.",
+          "Une soumission claire, que nous passons avec vous. Nous reprenons chaque élément ensemble - les travaux compris, ceux qui ne le sont pas, l'échéancier - pour qu'il ne reste aucune zone floue.",
       },
       {
         title: "Chantier",
         description:
-          "Des rencontres régulières, avec vous comme avec les sous-traitants, gardent tout le monde au même point : ce qui est fait, ce qui s'en vient, et ce qui doit être décidé. Vous n'avez pas à courir après l'information — elle vous arrive.",
+          "Des rencontres régulières, avec vous comme avec les sous-traitants, gardent tout le monde au même point : ce qui est fait, ce qui s'en vient, et ce qui doit être décidé. Vous n'avez pas à courir après l'information - elle vous arrive.",
       },
       {
         title: "Livraison",
         description:
-          "La livraison se fait après votre visite des lieux. Comme des visites sont prévues tout au long du chantier, vous avez vu le travail prendre forme — à la fin, on en refait une, ou plusieurs si vous préférez. On corrige ce qui doit l'être, et le projet vous est livré quand vous en êtes satisfait.",
+          "La livraison se fait après votre visite des lieux. Comme des visites sont prévues tout au long du chantier, vous avez vu le travail prendre forme - à la fin, on en refait une, ou plusieurs si vous préférez. On corrige ce qui doit l'être, et le projet vous est livré quand vous en êtes satisfait.",
       },
     ],
     featuredEyebrow: "Réalisations",
@@ -165,19 +169,19 @@ const fr: Dictionary = {
           "Coordination des professionnels et des corps de métier",
           "Suivi de l'échéancier et rencontres régulières",
         ],
-        imageId: "photo-1503387762-592deb58ef4e",
+        imageId: "/services/gestion-de-projet.jpg",
       },
       {
-        title: "Construction commerciale clé en main",
+        title: "Construction clé en main",
         description:
-          "À partir des plans de vos professionnels, nous construisons votre bâtiment ou votre local commercial jusqu'à la remise des clés : un seul contrat, et une équipe qui coordonne tous les corps de métier.",
+          "À partir des plans de vos professionnels, nous construisons votre bâtiment commercial, votre immeuble locatif de 6 logements et plus ou votre local commercial jusqu'à la remise des clés : un seul contrat, et une équipe qui coordonne tous les corps de métier.",
         points: [
           "Bâtiments commerciaux",
+          "Immeubles locatifs de 6 logements et plus",
           "Aménagement de locaux commerciaux",
-          "Agrandissements",
           "Un seul contrat, une seule équipe du début à la fin",
         ],
-        imageId: "photo-1541888946425-d81bb19240f5",
+        imageId: "photo-1508450859948-4e04fabaa4ea",
       },
       {
         title: "Rénovation résidentielle et commerciale",
@@ -200,41 +204,16 @@ const fr: Dictionary = {
     heroEyebrow: "Nos réalisations",
     heroTitle: "Nos chantiers",
     heroSubtitle:
-      "Quelques chantiers que nous avons menés. Nous en ajoutons au fur et à mesure — la photo passe souvent après le travail.",
+      "Quelques chantiers que nous avons menés. Nous en ajoutons au fur et à mesure - la photo passe souvent après le travail.",
     filterAll: "Tous",
     // Uniquement nos propres photos de chantier. Aucune image de banque ici.
-    items: [
-      {
-        title: "Salle de bain refaite au complet",
-        category: "Rénovation",
-        location: "Montréal",
-        description:
-          "Démolition complète, nouvelle douche en verre avec fond de galets, murs et plancher en céramique, vanité et ventilation. La pièce a été reprise du plancher au plafond.",
-        beforeImageId: "/realisations/salle-de-bain-avant.jpg",
-        imageId: "/realisations/salle-de-bain-apres.jpg",
-      },
-      {
-        title: "Planchers d'un immeuble résidentiel",
-        category: "Rénovation",
-        location: "Île-des-Sœurs, Montréal",
-        description:
-          "Céramique grand format posée en chevron dans les corridors, avec bordures et motifs en losange sur mesure. Un patron comme celui-là ne pardonne aucune coupe approximative.",
-        imageId: "/realisations/planchers-ids-1.jpg",
-      },
-      {
-        title: "Prolongement d'une entrée de sous-sol",
-        category: "Structure",
-        location: "Montréal",
-        description:
-          "Excavation le long de la fondation existante, coffrage et coulée de nouveaux murs de béton, étanchéité, puis dalle. Le genre de travaux qu'on ne voit plus une fois le terrain remblayé.",
-        imageId: "/realisations/sous-sol-1.jpg",
-      },
-    ],
+    // Vide pour l'instant : le propriétaire fournira de meilleures photos.
+    items: [],
     beforeLabel: "Avant",
     afterLabel: "Après",
     emptyTitle: "Peu de photos, beaucoup de chantiers",
     emptyBody:
-      "Habitar s'est bâtie par le bouche-à-oreille. Pendant des années, notre énergie est allée au résultat et à la satisfaction du client plutôt qu'à notre propre vitrine — nous avons donc accumulé les chantiers terminés bien plus vite que les photos. Nous rattrapons ce retard et cette page se remplira. D'ici là, appelez-nous : nous vous parlerons volontiers de projets comparables au vôtre.",
+      "Habitar s'est bâtie par le bouche-à-oreille. Pendant des années, notre énergie est allée au résultat et à la satisfaction du client plutôt qu'à notre propre vitrine - nous avons donc accumulé les chantiers terminés bien plus vite que les photos. Nous rattrapons ce retard et cette page se remplira. D'ici là, appelez-nous : nous vous parlerons volontiers de projets comparables au vôtre.",
     ctaTitle: "Votre projet pourrait être le prochain",
     ctaSubtitle: "Discutons de votre vision et voyons comment nous pouvons la concrétiser.",
   },
@@ -242,11 +221,11 @@ const fr: Dictionary = {
     heroEyebrow: "À propos",
     heroTitle: "Une entreprise de famille",
     heroSubtitle:
-      "Fondée en 2018 par un homme de métier, bâtie sans une seule publicité, et reprise aujourd'hui par la génération suivante — avec le même monde et les mêmes exigences.",
+      "Fondée en 2018 par un homme de métier, bâtie sans une seule publicité, et reprise aujourd'hui par la génération suivante - avec le même monde et les mêmes exigences.",
     storyTitle: "Notre histoire",
     storyParagraphs: [
       "Habitar Construction est une entreprise familiale. Elle a été bâtie par un homme de métier qui cumule plus de quinze ans de chantier et qui, pendant des années, a tout fait lui-même : l'estimation, le travail, le suivi des clients.",
-      "L'entreprise est immatriculée depuis avril 2018 et n'a jamais fait de publicité. Chaque nouveau client est venu par la recommandation d'un ancien, ce qui reste la seule forme de marketing qui ne s'achète pas. Notre énergie est allée au résultat et à la satisfaction du client plutôt qu'à notre propre vitrine — c'est pour ça que nous avons plus de chantiers derrière nous que de photos.",
+      "L'entreprise est immatriculée depuis avril 2018 et n'a jamais fait de publicité. Chaque nouveau client est venu par la recommandation d'un ancien, ce qui reste la seule forme de marketing qui ne s'achète pas. Notre énergie est allée au résultat et à la satisfaction du client plutôt qu'à notre propre vitrine - c'est pour ça que nous avons plus de chantiers derrière nous que de photos.",
       "Aujourd'hui, la relève est arrivée. La direction des chantiers est passée à un chargé de projet en construction, formé sur de grands chantiers montréalais ; le fondateur reste en retrait, pour conseiller. C'est ce qui permet à Habitar d'agir comme entrepreneur général et de prendre des projets plus ambitieux qu'avant, avec la même exigence sur le travail.",
       "Ce qu'un chargé de projet apporte, c'est la tenue du chantier : un échéancier écrit, des rencontres régulières avec vous et avec les sous-traitants, et des corps de métier qui avancent sous une même coordination.",
       "L'entreprise est constituée sous le nom de 9377-7720 Québec inc. et détient la licence RBQ 5763-1392-01, qui comprend les sous-catégories d'entrepreneur général.",
@@ -256,7 +235,7 @@ const fr: Dictionary = {
     licenceEyebrow: "Vérifiable",
     licenceTitle: "Notre licence",
     licenceSubtitle:
-      "Une entreprise de construction doit être licenciée par la Régie du bâtiment du Québec. Notre licence comprend les sous-catégories d'entrepreneur général. Voici notre numéro — il est public, et rien ne vous empêche de le vérifier avant de nous confier quoi que ce soit.",
+      "Une entreprise de construction doit être licenciée par la Régie du bâtiment du Québec. Notre licence comprend les sous-catégories d'entrepreneur général. Voici notre numéro - il est public, et rien ne vous empêche de le vérifier avant de nous confier quoi que ce soit.",
     licenceNote:
       "Vérifiez-le au registre des détenteurs de licence de la Régie du bâtiment du Québec. Nous sommes aussi immatriculés au Registraire des entreprises sous le numéro 1173640773, depuis le 30 avril 2018.",
     licenceItems: [],
@@ -289,6 +268,7 @@ const fr: Dictionary = {
       { value: "Structure", label: "charpente, toiture et ouvrages de béton" },
       { value: "Enveloppe", label: "isolation, revêtement, portes et fenêtres" },
       { value: "Finition", label: "céramique, armoires, comptoirs et retouches" },
+      { value: "Extérieur", label: "pavage, pavé uni, clôtures et aménagement du terrain" },
     ],
     ctaTitle: "Envie de travailler avec nous ?",
     ctaSubtitle: "Contactez-nous pour discuter de votre prochain projet.",
@@ -308,13 +288,14 @@ const fr: Dictionary = {
       submit: "Envoyer la demande",
       submitting: "Ouverture de votre messagerie...",
       success:
-        "Votre logiciel de courriel s'ouvre avec votre demande déjà rédigée — il ne vous reste qu'à l'envoyer.",
+        "Votre logiciel de courriel s'ouvre avec votre demande déjà rédigée - il ne vous reste qu'à l'envoyer.",
       successHint: "Rien ne s'est ouvert ? Écrivez-nous ou appelez-nous directement :",
-      emailSubject: "Demande de soumission — Habitar Construction",
+      emailSubject: "Demande de soumission - Habitar Construction",
     },
     projectTypes: [
       "Gestion de projet",
-      "Construction commerciale clé en main",
+      "Construction clé en main - bâtiment commercial",
+      "Construction clé en main - immeuble locatif de 6 logements et plus",
       "Aménagement de local commercial",
       "Rénovation résidentielle",
       "Rénovation commerciale",

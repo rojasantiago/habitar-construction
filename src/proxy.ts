@@ -25,7 +25,7 @@ function getPreferredLocale(request: NextRequest): string {
 }
 
 function unauthorized() {
-  return new NextResponse("Accès restreint — Habitar Construction", {
+  return new NextResponse("Accès restreint - Habitar Construction", {
     status: 401,
     headers: {
       "WWW-Authenticate": 'Basic realm="Habitar Construction", charset="UTF-8"',

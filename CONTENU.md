@@ -36,10 +36,15 @@ Depuis le 1er décembre 2026, « entrepreneur général », « clé en main »,
 
 Restent interdits :
 
-- **toute offre de construction résidentielle neuve** (maison, jumelé,
-  multiplex ou condo neufs) — sans 1.1.1 / 1.1.2 ni GCR, Habitar ne peut pas
-  en être l'entrepreneur. La construction clé en main est **commerciale** ; au
-  résidentiel, c'est de la **rénovation** et des agrandissements ;
+- **toute offre de construction résidentielle neuve visée par le plan de
+  garantie** — maisons unifamiliales, jumelés, duplex à quintuplex,
+  condos de 4 parties privatives superposées ou moins. Sans 1.1.1 / 1.1.2 ni
+  GCR, Habitar ne peut pas en être l'entrepreneur. La 1.3 permet par contre
+  de bâtir à partir de zéro **tout autre bâtiment**, quelle que soit sa
+  hauteur (commercial, ou résidentiel hors plan de garantie). La construction
+  clé en main est **commerciale** ou **multilogement locatif (6 logements et
+  plus)** ; pour le reste du résidentiel, c'est de la **rénovation** et des
+  agrandissements ;
 - les **maisons modulaires** : la page a été retirée pour la même raison ;
 - « design build » ou « de la conception à… » : les plans relèvent d'un
   architecte ou d'un ingénieur. On construit « à partir des plans de vos
@@ -65,7 +70,9 @@ portée exacte d'un contrat, pas la page d'accueil.
   d'être cité **et nommé**. La section se masque toute seule quand le tableau
   est vide. Ne jamais inventer de citation ni de nom.
 - **`projects.items` ne contient que les photos des vrais chantiers**
-  d'Habitar (sous `public/realisations/`). Aucune image de banque ne doit être
+  d'Habitar. Il est **vide pour l'instant** : le propriétaire trouvait les
+  photos pas assez professionnelles et en fournira d'autres (les anciennes
+  restent sous `public/realisations/`). Aucune image de banque ne doit être
   présentée comme une réalisation.
 - **Aucune adhésion ni garantie** — Garantie GCR, membre APCHQ, assurance —
   tant qu'elle n'est pas prouvée. La GCR ne couvre que le résidentiel neuf et
@@ -110,14 +117,18 @@ jamais sur la facture.
   « une seule personne responsable » — ça faisait travailleur autonome.
 - Le suivi de budget interne ne se met pas sur le site : ça ne regarde pas le
   client.
+- **Tiret simple** (-) partout dans le texte visible, jamais le tiret long ni
+  le demi-cadratin : le propriétaire trouve que ça « fait AI ».
 - Ne pas faire peur : dire ce que la précision **rapporte**, pas ce qu'elle
   exige.
 
 ## Les trois services, dans cet ordre
 
 1. **Gestion de projet**
-2. **Construction commerciale clé en main** — bâtiments et locaux
-   commerciaux, à partir des plans des professionnels du client.
+2. **Construction clé en main** — bâtiments et locaux commerciaux, et
+   **immeubles locatifs de 6 logements et plus**, à partir des plans des
+   professionnels du client. Toujours écrire « locatif » : un immeuble de
+   6 condos sur 4 étages ou moins reste couvert par le plan de garantie.
 3. **Rénovation résidentielle et commerciale** — du réaménagement d'un
    intérieur à la reprise complète à partir de la structure existante.
 

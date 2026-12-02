@@ -66,7 +66,7 @@ export function ProjectsGrid({ dict }: { dict: Dictionary }) {
               className="group flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-navy-900/10"
             >
               {/* Portrait, because that is how the site photographs were
-                  taken — a landscape crop would cut the height out of a
+                  taken - a landscape crop would cut the height out of a
                   corridor or a trench, which is the whole subject. */}
               <div className="relative aspect-3/4 overflow-hidden">
                 {project.beforeImageId ? (
@@ -78,7 +78,7 @@ export function ProjectsGrid({ dict }: { dict: Dictionary }) {
                       <div key={shot.label} className="relative overflow-hidden bg-white">
                         <Image
                           src={img(shot.src, 800)}
-                          alt={`${project.title} — ${shot.label}`}
+                          alt={`${project.title} - ${shot.label}`}
                           fill
                           sizes="(max-width: 640px) 50vw, (max-width: 1024px) 25vw, 17vw"
                           className="object-cover transition-transform duration-500 group-hover:scale-105"

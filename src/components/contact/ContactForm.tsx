@@ -19,7 +19,7 @@ export function ContactForm({ dict }: { dict: Dictionary }) {
     const body = [
       `${f.name}: ${get("name")}`,
       `${f.email}: ${get("email")}`,
-      `${f.phone}: ${get("phone") || "—"}`,
+      `${f.phone}: ${get("phone") || "-"}`,
       `${f.projectType}: ${get("projectType")}`,
       "",
       `${f.message}:`,
@@ -118,7 +118,7 @@ export function ContactForm({ dict }: { dict: Dictionary }) {
             className="rounded-lg border border-stone-300 px-4 py-2.5 text-sm text-navy-900 outline-none transition-colors focus:border-orange-500 focus:ring-2 focus:ring-orange-500/20"
           >
             <option value="" disabled>
-              —
+              -
             </option>
             {dict.contact.projectTypes.map((type) => (
               <option key={type} value={type}>

@@ -4,13 +4,15 @@ import type { Dictionary } from "../types";
  * English mirror of fr.ts. Same rule applies: nothing is claimed here that
  * cannot be verified. The licence carries general-contractor subclasses 1.2
  * and 1.3 but not 1.1.1 or 1.1.2, and the company is not GCR-accredited, so
- * the site offers no new residential construction.
+ * the site offers no new residential construction covered by the guarantee
+ * plan. Turnkey work is commercial or multi-unit (rental buildings of 6 units
+ * or more).
  */
 const en: Dictionary = {
   meta: {
     titleSuffix: "Habitar Construction",
     defaultDescription:
-      "Habitar Construction — a general contractor in Greater Montreal: project management, turnkey commercial construction, residential and commercial renovation. A family company since 2018, RBQ licence 5763-1392-01.",
+      "Habitar Construction - a general contractor in Greater Montreal: project management, turnkey construction (commercial and multi-unit rental), residential and commercial renovation. A family company since 2018, RBQ licence 5763-1392-01.",
   },
   nav: {
     home: "Home",
@@ -28,7 +30,7 @@ const en: Dictionary = {
     companyTitle: "Company",
     contactTitle: "Contact",
     hours: "Business hours",
-    hoursValue: "Mon – Fri: 7:00 AM – 5:00 PM",
+    hoursValue: "Mon - Fri: 7:00 AM - 5:00 PM",
     rights: "All rights reserved.",
   },
   common: {
@@ -43,7 +45,7 @@ const en: Dictionary = {
     rbqLicense: "RBQ licence: 5763-1392-01",
   },
   home: {
-    heroEyebrow: "General contractor — residential & commercial",
+    heroEyebrow: "General contractor - residential & commercial",
     heroTitle: "Your project, delivered",
     heroHighlight: "as promised.",
     heroSubtitle:
@@ -56,7 +58,8 @@ const en: Dictionary = {
       "General contractor",
       "Family company since 2018",
       "Project management",
-      "Turnkey commercial construction",
+      "Turnkey construction",
+      "Rental buildings of 6 units or more",
       "Residential and commercial renovation",
       "Recommended by word of mouth",
       "Free estimate",
@@ -64,12 +67,13 @@ const en: Dictionary = {
     ],
     badgeValue: "2018",
     badgeLabel: "in business since",
-    // The four stages of a job, in words a homeowner recognizes.
+    // The five stages of a job, in words a homeowner recognizes.
     stats: [
       { value: "Site", label: "excavation, grading and foundation" },
       { value: "Structure", label: "framing, roofing and concrete works" },
       { value: "Envelope", label: "insulation, cladding, doors and windows" },
       { value: "Finishing", label: "tile, cabinets, countertops and touch-ups" },
+      { value: "Outdoors", label: "paving, pavers, fencing and landscaping" },
     ],
     servicesEyebrow: "What we offer",
     servicesTitle: "Complete services, one team",
@@ -78,7 +82,7 @@ const en: Dictionary = {
     whyEyebrow: "Why Habitar",
     whyTitle: "A reliable partner from the first shovel to the handover of the keys",
     whySubtitle:
-      "Most jobs go wrong at the seams: between the excavator and the concrete crew, between the roofer and the finisher. As general contractor, we coordinate every trade — the seam stops being your problem.",
+      "Most jobs go wrong at the seams: between the excavator and the concrete crew, between the roofer and the finisher. As general contractor, we coordinate every trade - the seam stops being your problem.",
     whyItems: [
       {
         title: "A family company",
@@ -93,7 +97,7 @@ const en: Dictionary = {
       {
         title: "An estimate we explain",
         description:
-          "A firm written estimate, which we take the time to walk you through before you sign. What is included and what is not is set out in black and white, and any addition goes through a signed change order before the work starts — never discovered on the final invoice.",
+          "A firm written estimate, which we take the time to walk you through before you sign. What is included and what is not is set out in black and white, and any addition goes through a signed change order before the work starts - never discovered on the final invoice.",
       },
       {
         title: "A site kept properly",
@@ -112,17 +116,17 @@ const en: Dictionary = {
       {
         title: "Estimate",
         description:
-          "A clear estimate, which we go through with you. We walk every element together — the work included, the work that is not, the schedule — so nothing is left vague.",
+          "A clear estimate, which we go through with you. We walk every element together - the work included, the work that is not, the schedule - so nothing is left vague.",
       },
       {
         title: "Construction",
         description:
-          "Regular meetings, with you and with the trades alike, keep everyone at the same point: what is done, what is coming, and what needs deciding. You don't chase the information — it reaches you.",
+          "Regular meetings, with you and with the trades alike, keep everyone at the same point: what is done, what is coming, and what needs deciding. You don't chase the information - it reaches you.",
       },
       {
         title: "Handover",
         description:
-          "Handover comes after you have walked the finished work. Visits are planned throughout the job, so you have watched it take shape — at the end we walk it once more, or as many times as you like. We correct whatever needs correcting, and the project is handed over when you are satisfied with it.",
+          "Handover comes after you have walked the finished work. Visits are planned throughout the job, so you have watched it take shape - at the end we walk it once more, or as many times as you like. We correct whatever needs correcting, and the project is handed over when you are satisfied with it.",
       },
     ],
     featuredEyebrow: "Our work",
@@ -154,19 +158,19 @@ const en: Dictionary = {
           "Coordination of professionals and trades",
           "Schedule follow-up and regular meetings",
         ],
-        imageId: "photo-1503387762-592deb58ef4e",
+        imageId: "/services/gestion-de-projet.jpg",
       },
       {
-        title: "Turnkey commercial construction",
+        title: "Turnkey construction",
         description:
-          "Working from your professionals' plans, we build your commercial building or space through to the handover of the keys: one contract, and one team that coordinates every trade.",
+          "Working from your professionals' plans, we build your commercial building, your rental building of 6 units or more, or your commercial space through to the handover of the keys: one contract, and one team that coordinates every trade.",
         points: [
           "Commercial buildings",
+          "Rental buildings of 6 units or more",
           "Commercial space fit-outs",
-          "Additions",
           "One contract, one team from start to finish",
         ],
-        imageId: "photo-1541888946425-d81bb19240f5",
+        imageId: "photo-1508450859948-4e04fabaa4ea",
       },
       {
         title: "Residential and commercial renovation",
@@ -189,41 +193,16 @@ const en: Dictionary = {
     heroEyebrow: "Our work",
     heroTitle: "Our projects",
     heroSubtitle:
-      "A few of the projects we have delivered. We add to this as we go — the photograph tends to come second to the work.",
+      "A few of the projects we have delivered. We add to this as we go - the photograph tends to come second to the work.",
     filterAll: "All",
     // Our own job-site photographs only. No stock imagery here.
-    items: [
-      {
-        title: "Bathroom rebuilt from scratch",
-        category: "Renovation",
-        location: "Montreal",
-        description:
-          "Full strip-out, new glass shower with a pebble base, ceramic walls and floor, vanity and ventilation. The room was rebuilt from the floor to the ceiling.",
-        beforeImageId: "/realisations/salle-de-bain-avant.jpg",
-        imageId: "/realisations/salle-de-bain-apres.jpg",
-      },
-      {
-        title: "Corridor floors in a residential building",
-        category: "Renovation",
-        location: "Nuns' Island, Montreal",
-        description:
-          "Large-format ceramic laid in a chevron pattern through the corridors, with custom borders and diamond inlays. A pattern like that forgives no rough cut.",
-        imageId: "/realisations/planchers-ids-1.jpg",
-      },
-      {
-        title: "Extending a basement entrance",
-        category: "Structure",
-        location: "Montreal",
-        description:
-          "Excavation alongside the existing foundation, formwork and new poured concrete walls, waterproofing, then the slab. The kind of work nobody sees once the ground is backfilled.",
-        imageId: "/realisations/sous-sol-1.jpg",
-      },
-    ],
+    // Empty for now: the owner will supply better photographs.
+    items: [],
     beforeLabel: "Before",
     afterLabel: "After",
     emptyTitle: "Few photos, plenty of job sites",
     emptyBody:
-      "Habitar was built on word of mouth. For years our energy went into the result and the client's satisfaction rather than our own shop window — so we have collected finished job sites a good deal faster than photographs. We're catching up, and this page will fill. In the meantime, call us: we'll gladly talk you through projects comparable to yours.",
+      "Habitar was built on word of mouth. For years our energy went into the result and the client's satisfaction rather than our own shop window - so we have collected finished job sites a good deal faster than photographs. We're catching up, and this page will fill. In the meantime, call us: we'll gladly talk you through projects comparable to yours.",
     ctaTitle: "Your project could be next",
     ctaSubtitle: "Let's discuss your vision and see how we can build it.",
   },
@@ -231,11 +210,11 @@ const en: Dictionary = {
     heroEyebrow: "About",
     heroTitle: "A family company",
     heroSubtitle:
-      "Founded in 2018 by a tradesman, built without a single advertisement, and taken over today by the next generation — same crew, same standards.",
+      "Founded in 2018 by a tradesman, built without a single advertisement, and taken over today by the next generation - same crew, same standards.",
     storyTitle: "Our story",
     storyParagraphs: [
       "Habitar Construction is a family company. It was built by a tradesman with more than fifteen years on job sites who, for years, did all of it himself: the estimating, the work, the follow-up with clients.",
-      "The company has been registered since April 2018 and has never advertised. Every new client came on the recommendation of an earlier one, which remains the one form of marketing you cannot buy. Our energy went into the result and the client's satisfaction rather than our own shop window — which is why we have more finished job sites behind us than photographs of them.",
+      "The company has been registered since April 2018 and has never advertised. Every new client came on the recommendation of an earlier one, which remains the one form of marketing you cannot buy. Our energy went into the result and the client's satisfaction rather than our own shop window - which is why we have more finished job sites behind us than photographs of them.",
       "Today the next generation has stepped in. Site management has passed to a construction project manager trained on large Montreal job sites, while the founder stays in the background to advise. That is what lets Habitar act as a general contractor and take on more ambitious work than before, with the same standards on the build.",
       "What a project manager brings is how the site is kept: a written schedule, regular meetings with you and with the trades, and every trade moving forward under one coordination.",
       "The company is incorporated as 9377-7720 Québec inc. and holds RBQ licence 5763-1392-01, which includes the general contractor subclasses.",
@@ -245,7 +224,7 @@ const en: Dictionary = {
     licenceEyebrow: "Verifiable",
     licenceTitle: "Our licence",
     licenceSubtitle:
-      "A construction company has to be licensed by the Régie du bâtiment du Québec. Our licence includes the general contractor subclasses. Here is our number — it is public, and nothing stops you from checking it before you trust us with anything.",
+      "A construction company has to be licensed by the Régie du bâtiment du Québec. Our licence includes the general contractor subclasses. Here is our number - it is public, and nothing stops you from checking it before you trust us with anything.",
     licenceNote:
       "Look it up in the Régie du bâtiment du Québec's register of licence holders. We are also on the Quebec enterprise register under number 1173640773, since 30 April 2018.",
     licenceItems: [],
@@ -278,6 +257,7 @@ const en: Dictionary = {
       { value: "Structure", label: "framing, roofing and concrete works" },
       { value: "Envelope", label: "insulation, cladding, doors and windows" },
       { value: "Finishing", label: "tile, cabinets, countertops and touch-ups" },
+      { value: "Outdoors", label: "paving, pavers, fencing and landscaping" },
     ],
     ctaTitle: "Want to work with us?",
     ctaSubtitle: "Get in touch to discuss your next project.",
@@ -297,13 +277,14 @@ const en: Dictionary = {
       submit: "Send request",
       submitting: "Opening your email app...",
       success:
-        "Your email app is opening with the request already written — all you have to do is send it.",
+        "Your email app is opening with the request already written - all you have to do is send it.",
       successHint: "Nothing opened? Write or call us directly:",
-      emailSubject: "Estimate request — Habitar Construction",
+      emailSubject: "Estimate request - Habitar Construction",
     },
     projectTypes: [
       "Project management",
-      "Turnkey commercial construction",
+      "Turnkey construction - commercial building",
+      "Turnkey construction - rental building of 6 units or more",
       "Commercial space fit-out",
       "Residential renovation",
       "Commercial renovation",

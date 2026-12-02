@@ -33,7 +33,7 @@ export async function generateMetadata({
   if (!isLocale(locale)) return {};
   const dict = await getDictionary(locale);
   const baseUrl = getBaseUrl();
-  const title = `${dict.meta.titleSuffix} — ${dict.home.heroTitle} ${dict.home.heroHighlight}`;
+  const title = `${dict.meta.titleSuffix} - ${dict.home.heroTitle} ${dict.home.heroHighlight}`;
 
   return {
     metadataBase: new URL(baseUrl),
