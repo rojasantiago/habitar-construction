@@ -130,13 +130,15 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
                 {link.label}
               </Link>
             ))}
-            <a
-              href={`tel:${dict.common.phone.replace(/[^\d+]/g, "")}`}
-              className="mt-2 flex items-center gap-2 px-3 py-2 text-sm font-semibold text-navy-900"
-            >
-              <Phone size={16} className="text-orange-500" />
-              {dict.common.phone}
-            </a>
+            {dict.common.phone && (
+              <a
+                href={`tel:${dict.common.phone.replace(/[^\d+]/g, "")}`}
+                className="mt-2 flex items-center gap-2 px-3 py-2 text-sm font-semibold text-navy-900"
+              >
+                <Phone size={16} className="text-orange-500" />
+                {dict.common.phone}
+              </a>
+            )}
             <div className="mt-1 px-3">
               <LanguageSwitcher locale={locale} />
             </div>

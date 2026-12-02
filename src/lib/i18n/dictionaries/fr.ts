@@ -45,7 +45,9 @@ const fr: Dictionary = {
     rights: "Tous droits réservés.",
   },
   common: {
-    phone: "(514) 655-2458",
+    // Vide pour l'instant, à la demande du propriétaire : le numéro ne
+    // s'affiche nulle part tant que ce champ est vide.
+    phone: "",
     email: "habitar.construction@gmail.com",
     region: "Grand Montréal et environs",
     addressLine: "7146, boulevard Pie-IX, Montréal (Québec) H2A 2G4",
@@ -213,7 +215,7 @@ const fr: Dictionary = {
     afterLabel: "Après",
     emptyTitle: "Peu de photos, beaucoup de chantiers",
     emptyBody:
-      "Habitar s'est bâtie par le bouche-à-oreille. Pendant des années, notre énergie est allée au résultat et à la satisfaction du client plutôt qu'à notre propre vitrine - nous avons donc accumulé les chantiers terminés bien plus vite que les photos. Nous rattrapons ce retard et cette page se remplira. D'ici là, appelez-nous : nous vous parlerons volontiers de projets comparables au vôtre.",
+      "Habitar s'est bâtie par le bouche-à-oreille. Pendant des années, notre énergie est allée au résultat et à la satisfaction du client plutôt qu'à notre propre vitrine - nous avons donc accumulé les chantiers terminés bien plus vite que les photos. Nous rattrapons ce retard et cette page se remplira. D'ici là, écrivez-nous : nous vous parlerons volontiers de projets comparables au vôtre.",
     ctaTitle: "Votre projet pourrait être le prochain",
     ctaSubtitle: "Discutons de votre vision et voyons comment nous pouvons la concrétiser.",
   },
@@ -289,7 +291,7 @@ const fr: Dictionary = {
       submitting: "Ouverture de votre messagerie...",
       success:
         "Votre logiciel de courriel s'ouvre avec votre demande déjà rédigée - il ne vous reste qu'à l'envoyer.",
-      successHint: "Rien ne s'est ouvert ? Écrivez-nous ou appelez-nous directement :",
+      successHint: "Rien ne s'est ouvert ? Écrivez-nous directement :",
       emailSubject: "Demande de soumission - Habitar Construction",
     },
     projectTypes: [

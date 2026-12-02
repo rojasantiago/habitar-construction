@@ -34,7 +34,9 @@ const en: Dictionary = {
     rights: "All rights reserved.",
   },
   common: {
-    phone: "(514) 655-2458",
+    // Empty for now, at the owner's request: the number shows nowhere
+    // while this is empty.
+    phone: "",
     email: "habitar.construction@gmail.com",
     region: "Greater Montreal and surrounding areas",
     addressLine: "7146 Pie-IX Blvd, Montreal, Quebec H2A 2G4",
@@ -202,7 +204,7 @@ const en: Dictionary = {
     afterLabel: "After",
     emptyTitle: "Few photos, plenty of job sites",
     emptyBody:
-      "Habitar was built on word of mouth. For years our energy went into the result and the client's satisfaction rather than our own shop window - so we have collected finished job sites a good deal faster than photographs. We're catching up, and this page will fill. In the meantime, call us: we'll gladly talk you through projects comparable to yours.",
+      "Habitar was built on word of mouth. For years our energy went into the result and the client's satisfaction rather than our own shop window - so we have collected finished job sites a good deal faster than photographs. We're catching up, and this page will fill. In the meantime, write to us: we'll gladly talk you through projects comparable to yours.",
     ctaTitle: "Your project could be next",
     ctaSubtitle: "Let's discuss your vision and see how we can build it.",
   },
@@ -278,7 +280,7 @@ const en: Dictionary = {
       submitting: "Opening your email app...",
       success:
         "Your email app is opening with the request already written - all you have to do is send it.",
-      successHint: "Nothing opened? Write or call us directly:",
+      successHint: "Nothing opened? Write to us directly:",
       emailSubject: "Estimate request - Habitar Construction",
     },
     projectTypes: [

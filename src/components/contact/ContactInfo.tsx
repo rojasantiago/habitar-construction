@@ -3,12 +3,17 @@ import type { Dictionary } from "@/lib/i18n/types";
 
 export function ContactInfo({ dict }: { dict: Dictionary }) {
   const items = [
-    {
-      icon: Phone,
-      label: dict.contact.infoPhone,
-      value: dict.common.phone,
-      href: `tel:${dict.common.phone.replace(/[^\d+]/g, "")}`,
-    },
+    // Le téléphone ne s'affiche que s'il est renseigné dans le dictionnaire.
+    ...(dict.common.phone
+      ? [
+          {
+            icon: Phone,
+            label: dict.contact.infoPhone,
+            value: dict.common.phone,
+            href: `tel:${dict.common.phone.replace(/[^\d+]/g, "")}`,
+          },
+        ]
+      : []),
     {
       icon: Mail,
       label: dict.contact.infoEmail,

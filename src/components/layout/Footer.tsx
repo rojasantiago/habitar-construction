@@ -82,13 +82,15 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <h3 className="text-xs font-semibold uppercase tracking-[0.15em] text-white">
             {dict.footer.contactTitle}
           </h3>
-          <a
-            href={`tel:${dict.common.phone.replace(/[^\d+]/g, "")}`}
-            className="flex items-center gap-2 text-sm text-slate-400 hover:text-orange-400"
-          >
-            <Phone size={16} className="shrink-0 text-orange-500" />
-            {dict.common.phone}
-          </a>
+          {dict.common.phone && (
+            <a
+              href={`tel:${dict.common.phone.replace(/[^\d+]/g, "")}`}
+              className="flex items-center gap-2 text-sm text-slate-400 hover:text-orange-400"
+            >
+              <Phone size={16} className="shrink-0 text-orange-500" />
+              {dict.common.phone}
+            </a>
+          )}
           <a
             href={`mailto:${dict.common.email}`}
             className="flex items-center gap-2 text-sm text-slate-400 hover:text-orange-400"

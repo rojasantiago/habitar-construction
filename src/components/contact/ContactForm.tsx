@@ -52,13 +52,15 @@ export function ContactForm({ dict }: { dict: Dictionary }) {
               <Mail size={16} className="text-orange-500" />
               {dict.common.email}
             </a>
-            <a
-              href={`tel:${tel}`}
-              className="inline-flex items-center gap-2 text-sm font-semibold text-navy-900 hover:text-orange-600"
-            >
-              <Phone size={16} className="text-orange-500" />
-              {dict.common.phone}
-            </a>
+            {dict.common.phone && (
+              <a
+                href={`tel:${tel}`}
+                className="inline-flex items-center gap-2 text-sm font-semibold text-navy-900 hover:text-orange-600"
+              >
+                <Phone size={16} className="text-orange-500" />
+                {dict.common.phone}
+              </a>
+            )}
           </div>
         </div>
       </div>
