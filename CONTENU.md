@@ -73,7 +73,10 @@ portée exacte d'un contrat, pas la page d'accueil.
   d'Habitar. Il est **vide pour l'instant** : le propriétaire trouvait les
   photos pas assez professionnelles et en fournira d'autres (les anciennes
   restent sous `public/realisations/`). Aucune image de banque ne doit être
-  présentée comme une réalisation.
+  présentée comme une réalisation. **Tant que le tableau est vide, la page
+  Réalisations est cachée** : retirée du menu, du pied de page et du plan du
+  site, et son adresse renvoie une erreur 404. Elle revient d'elle-même dès
+  qu'on ajoute une photo.
 - **Aucune adhésion ni garantie** — Garantie GCR, membre APCHQ, assurance —
   tant qu'elle n'est pas prouvée. La GCR ne couvre que le résidentiel neuf et
   exige une licence 1.1.1 ou 1.1.2 : Habitar n'en fait pas partie.

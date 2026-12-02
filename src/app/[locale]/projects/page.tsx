@@ -25,6 +25,8 @@ export default async function ProjectsPage({
   const { locale } = await params;
   if (!isLocale(locale)) notFound();
   const dict = await getDictionary(locale);
+  // Pas de page vide : elle revient d'elle-même quand des photos sont ajoutées.
+  if (dict.projects.items.length === 0) notFound();
 
   return (
     <>

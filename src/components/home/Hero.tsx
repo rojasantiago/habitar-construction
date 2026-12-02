@@ -74,7 +74,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
           <p className="mt-1 text-sm text-slate-300">{h.badgeLabel}</p>
           <div className="my-4 h-px w-full bg-white/10" />
           <a
-            href={`/${locale}/projects`}
+            href={`/${locale}/services`}
             className="inline-flex items-center gap-1.5 text-sm font-semibold text-orange-400 transition-colors hover:text-orange-300"
           >
             {dict.common.ctaSecondary}

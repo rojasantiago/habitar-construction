@@ -40,7 +40,7 @@ export function CTASection({
             <Button href={`/${locale}/contact`} variant="primary" withArrow>
               {dict.common.ctaPrimary}
             </Button>
-            <Button href={`/${locale}/projects`} variant="ghost">
+            <Button href={`/${locale}/services`} variant="ghost">
               {dict.common.ctaSecondary}
             </Button>
           </div>

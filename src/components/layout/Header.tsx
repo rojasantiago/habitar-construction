@@ -29,7 +29,10 @@ export function Header({ locale, dict }: { locale: Locale; dict: Dictionary }) {
   const links = [
     { href: `/${locale}`, label: dict.nav.home },
     { href: `/${locale}/services`, label: dict.nav.services },
-    { href: `/${locale}/projects`, label: dict.nav.projects },
+    // La page Réalisations reste cachée tant qu'elle n'a pas de photos.
+    ...(dict.projects.items.length > 0
+      ? [{ href: `/${locale}/projects`, label: dict.nav.projects }]
+      : []),
     { href: `/${locale}/about`, label: dict.nav.about },
     { href: `/${locale}/contact`, label: dict.nav.contact },
   ];
