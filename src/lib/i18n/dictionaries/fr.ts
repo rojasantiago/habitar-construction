@@ -91,9 +91,9 @@ const fr: Dictionary = {
     servicesSubtitle:
       "De la gestion de projet à la construction clé en main, nous coordonnons chaque étape pour vous éviter les maux de tête.",
     whyEyebrow: "Pourquoi Habitar",
-    whyTitle: "Un partenaire fiable du premier coup de pelle à la remise des clés",
+    whyTitle: "La confiance se bâtit, comme tout le reste",
     whySubtitle:
-      "La plupart des chantiers dérapent aux jonctions : entre l'excavateur et le coffreur, entre le couvreur et le finisseur. Comme entrepreneur général, nous coordonnons tous les corps de métier - la jonction cesse d'être votre problème.",
+      "Chez Habitar, la confiance n'est pas un slogan : elle se gagne, un projet à la fois. Nous travaillons avec vous, pas seulement pour vous. Chaque décision est expliquée, chaque étape est partagée, et vous savez toujours où en est votre projet. C'est comme ça qu'un chantier se passe bien, et c'est pour ça que nos clients nous recommandent.",
     whyItems: [
       {
         title: "Une entreprise de famille",

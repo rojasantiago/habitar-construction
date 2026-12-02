@@ -80,9 +80,9 @@ const en: Dictionary = {
     servicesSubtitle:
       "From project management to turnkey construction, we coordinate every step to spare you the headaches.",
     whyEyebrow: "Why Habitar",
-    whyTitle: "A reliable partner from the first shovel to the handover of the keys",
+    whyTitle: "Trust is built, like everything else",
     whySubtitle:
-      "Most jobs go wrong at the seams: between the excavator and the concrete crew, between the roofer and the finisher. As general contractor, we coordinate every trade - the seam stops being your problem.",
+      "At Habitar, trust is not a slogan: it is earned, one project at a time. We work with you, not just for you. Every decision is explained, every step is shared, and you always know where your project stands. That is how a job goes well, and why our clients recommend us.",
     whyItems: [
       {
         title: "A family company",
