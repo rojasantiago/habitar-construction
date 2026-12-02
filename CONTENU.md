@@ -42,8 +42,8 @@ Restent interdits :
   GCR, Habitar ne peut pas en être l'entrepreneur. La 1.3 permet par contre
   de bâtir à partir de zéro **tout autre bâtiment**, quelle que soit sa
   hauteur (commercial, ou résidentiel hors plan de garantie). La construction
-  clé en main est **commerciale** ou **multilogement locatif (6 logements et
-  plus)** ; pour le reste du résidentiel, c'est de la **rénovation** et des
+  clé en main est **commerciale**, **institutionnelle** ou **résidentiel
+  lourd (immeubles locatifs de 6 logements et plus)** ; pour le reste du résidentiel, c'est de la **rénovation** et des
   agrandissements ;
 - les **maisons modulaires** : la page a été retirée pour la même raison ;
 - « design build » ou « de la conception à… » : les plans relèvent d'un
@@ -125,11 +125,13 @@ jamais sur la facture.
 ## Les trois services, dans cet ordre
 
 1. **Gestion de projet**
-2. **Construction clé en main** — bâtiments et locaux commerciaux, et
-   **immeubles locatifs de 6 logements et plus**, à partir des plans des
-   professionnels du client. Toujours écrire « locatif » : un immeuble de
-   6 condos sur 4 étages ou moins reste couvert par le plan de garantie.
-3. **Rénovation résidentielle et commerciale** — du réaménagement d'un
+2. **Construction clé en main** — commercial, institutionnel (écoles, CPE,
+   cliniques) et **résidentiel lourd**, à partir des plans des professionnels
+   du client. « Résidentiel lourd » est toujours précisé une fois par
+   « immeubles locatifs de 6 logements et plus » : un immeuble de condos de
+   4 parties superposées ou moins reste couvert par le plan de garantie, même
+   s'il est construit en béton.
+3. **Rénovation résidentielle, commerciale et institutionnelle** — du réaménagement d'un
    intérieur à la reprise complète à partir de la structure existante.
 
 ## Le site n'est pas public

@@ -5,14 +5,14 @@ import type { Dictionary } from "../types";
  * cannot be verified. The licence carries general-contractor subclasses 1.2
  * and 1.3 but not 1.1.1 or 1.1.2, and the company is not GCR-accredited, so
  * the site offers no new residential construction covered by the guarantee
- * plan. Turnkey work is commercial or multi-unit (rental buildings of 6 units
- * or more).
+ * plan. Turnkey work is commercial, institutional or large residential
+ * (rental buildings of 6 units or more).
  */
 const en: Dictionary = {
   meta: {
     titleSuffix: "Habitar Construction",
     defaultDescription:
-      "Habitar Construction - a general contractor in Greater Montreal: project management, turnkey construction (commercial and multi-unit rental), residential and commercial renovation. A family company since 2018, RBQ licence 5763-1392-01.",
+      "Habitar Construction - a general contractor in Greater Montreal: project management, turnkey construction (commercial, institutional and large residential), residential, commercial and institutional renovation. A family company since 2018, RBQ licence 5763-1392-01.",
   },
   nav: {
     home: "Home",
@@ -24,7 +24,7 @@ const en: Dictionary = {
   },
   footer: {
     tagline:
-      "A general contractor for your residential renovations and commercial projects, from the first meeting to the handover of the keys.",
+      "A general contractor for your residential, commercial and institutional projects, from the first meeting to the handover of the keys.",
     ctaTitle: "Questions about your project? Let's talk.",
     servicesTitle: "Services",
     companyTitle: "Company",
@@ -45,7 +45,7 @@ const en: Dictionary = {
     rbqLicense: "RBQ licence: 5763-1392-01",
   },
   home: {
-    heroEyebrow: "General contractor - residential & commercial",
+    heroEyebrow: "General contractor - residential, commercial & institutional",
     heroTitle: "Your project, delivered",
     heroHighlight: "as promised.",
     heroSubtitle:
@@ -59,8 +59,8 @@ const en: Dictionary = {
       "Family company since 2018",
       "Project management",
       "Turnkey construction",
-      "Rental buildings of 6 units or more",
-      "Residential and commercial renovation",
+      "Commercial, institutional and large residential",
+      "Residential, commercial and institutional renovation",
       "Recommended by word of mouth",
       "Free estimate",
       "Answered within 24 hours",
@@ -163,23 +163,23 @@ const en: Dictionary = {
       {
         title: "Turnkey construction",
         description:
-          "Working from your professionals' plans, we build your commercial building, your rental building of 6 units or more, or your commercial space through to the handover of the keys: one contract, and one team that coordinates every trade.",
+          "Commercial, institutional or large residential: working from your professionals' plans, we build your building through to the handover of the keys, with one contract and one team that coordinates every trade.",
         points: [
-          "Commercial buildings",
-          "Rental buildings of 6 units or more",
-          "Commercial space fit-outs",
+          "Commercial buildings and spaces",
+          "Institutional buildings: schools, daycares, clinics",
+          "Large residential: rental buildings of 6 units or more",
           "One contract, one team from start to finish",
         ],
         imageId: "photo-1508450859948-4e04fabaa4ea",
       },
       {
-        title: "Residential and commercial renovation",
+        title: "Residential, commercial and institutional renovation",
         description:
           "From reworking an interior through to starting over from the existing structure. We scale the work to what you are after and to what the building allows.",
         points: [
           "Kitchens, bathrooms and basements",
           "Major renovations and complete conversions",
-          "Reworking commercial spaces",
+          "Reworking commercial and institutional spaces",
           "Insulation, soundproofing, doors and windows",
         ],
         imageId: "photo-1600607687939-ce8a6c25118c",
@@ -283,11 +283,13 @@ const en: Dictionary = {
     },
     projectTypes: [
       "Project management",
-      "Turnkey construction - commercial building",
-      "Turnkey construction - rental building of 6 units or more",
+      "Turnkey construction - commercial",
+      "Turnkey construction - institutional",
+      "Turnkey construction - large residential (rental, 6 units or more)",
       "Commercial space fit-out",
       "Residential renovation",
       "Commercial renovation",
+      "Institutional renovation",
       "Addition",
       "Other",
     ],

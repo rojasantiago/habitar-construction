@@ -7,8 +7,8 @@ import type { Dictionary } from "../types";
  * général 1.2 et 1.3 : le site peut donc dire « entrepreneur général ». Elle ne
  * comprend pas 1.1.1 ni 1.1.2, et l'entreprise n'est pas accréditée GCR : le site
  * n'offre donc aucune construction résidentielle neuve visée par le plan de
- * garantie. La construction clé en main est commerciale ou multilogement
- * (immeubles locatifs de 6 logements et plus) ; pour le reste du
+ * garantie. La construction clé en main est commerciale, institutionnelle
+ * ou résidentiel lourd (immeubles locatifs de 6 logements et plus) ; pour le reste du
  * résidentiel, c'est de la rénovation. La Loi sur la
  * protection du consommateur juge l'impression générale que dégage une page,
  * pas seulement ses mots. C'est la soumission écrite qui fixe la portée exacte
@@ -23,7 +23,7 @@ const fr: Dictionary = {
   meta: {
     titleSuffix: "Habitar Construction",
     defaultDescription:
-      "Habitar Construction - entrepreneur général du Grand Montréal : gestion de projet, construction clé en main (commerciale et multilogement locatif), rénovation résidentielle et commerciale. Entreprise familiale depuis 2018, licence RBQ 5763-1392-01.",
+      "Habitar Construction - entrepreneur général du Grand Montréal : gestion de projet, construction clé en main (commercial, institutionnel et résidentiel lourd), rénovation résidentielle, commerciale et institutionnelle. Entreprise familiale depuis 2018, licence RBQ 5763-1392-01.",
   },
   nav: {
     home: "Accueil",
@@ -35,7 +35,7 @@ const fr: Dictionary = {
   },
   footer: {
     tagline:
-      "Entrepreneur général pour vos rénovations résidentielles et vos projets commerciaux, de la première rencontre à la remise des clés.",
+      "Entrepreneur général pour vos projets résidentiels, commerciaux et institutionnels, de la première rencontre à la remise des clés.",
     ctaTitle: "Une question sur votre projet ? Parlons-en.",
     servicesTitle: "Services",
     companyTitle: "Entreprise",
@@ -56,7 +56,7 @@ const fr: Dictionary = {
     rbqLicense: "Licence RBQ : 5763-1392-01",
   },
   home: {
-    heroEyebrow: "Entrepreneur général - résidentiel & commercial",
+    heroEyebrow: "Entrepreneur général - résidentiel, commercial & institutionnel",
     heroTitle: "Votre projet, livré",
     heroHighlight: "comme promis.",
     heroSubtitle:
@@ -70,8 +70,8 @@ const fr: Dictionary = {
       "Entreprise familiale depuis 2018",
       "Gestion de projet",
       "Construction clé en main",
-      "Immeubles locatifs de 6 logements et plus",
-      "Rénovation résidentielle et commerciale",
+      "Commercial, institutionnel et résidentiel lourd",
+      "Rénovation résidentielle, commerciale et institutionnelle",
       "Recommandé de bouche à oreille",
       "Soumission gratuite",
       "Réponse en 24 heures",
@@ -174,23 +174,23 @@ const fr: Dictionary = {
       {
         title: "Construction clé en main",
         description:
-          "À partir des plans de vos professionnels, nous construisons votre bâtiment commercial, votre immeuble locatif de 6 logements et plus ou votre local commercial jusqu'à la remise des clés : un seul contrat, et une équipe qui coordonne tous les corps de métier.",
+          "Commercial, institutionnel ou résidentiel lourd : à partir des plans de vos professionnels, nous construisons votre bâtiment jusqu'à la remise des clés, avec un seul contrat et une équipe qui coordonne tous les corps de métier.",
         points: [
-          "Bâtiments commerciaux",
-          "Immeubles locatifs de 6 logements et plus",
-          "Aménagement de locaux commerciaux",
+          "Bâtiments et locaux commerciaux",
+          "Bâtiments institutionnels : écoles, CPE, cliniques",
+          "Résidentiel lourd : immeubles locatifs de 6 logements et plus",
           "Un seul contrat, une seule équipe du début à la fin",
         ],
         imageId: "photo-1508450859948-4e04fabaa4ea",
       },
       {
-        title: "Rénovation résidentielle et commerciale",
+        title: "Rénovation résidentielle, commerciale et institutionnelle",
         description:
           "De la modification d'un intérieur jusqu'à la reprise complète à partir de la structure existante. On ajuste l'ampleur des travaux à ce que vous cherchez et à ce que le bâtiment permet.",
         points: [
           "Cuisines, salles de bain et sous-sols",
           "Rénovations majeures et transformations complètes",
-          "Réaménagement de locaux commerciaux",
+          "Réaménagement de locaux commerciaux et institutionnels",
           "Isolation, insonorisation, portes et fenêtres",
         ],
         imageId: "photo-1600607687939-ce8a6c25118c",
@@ -294,11 +294,13 @@ const fr: Dictionary = {
     },
     projectTypes: [
       "Gestion de projet",
-      "Construction clé en main - bâtiment commercial",
-      "Construction clé en main - immeuble locatif de 6 logements et plus",
+      "Construction clé en main - commercial",
+      "Construction clé en main - institutionnel",
+      "Construction clé en main - résidentiel lourd (locatif, 6 logements et plus)",
       "Aménagement de local commercial",
       "Rénovation résidentielle",
       "Rénovation commerciale",
+      "Rénovation institutionnelle",
       "Agrandissement",
       "Autre",
     ],
