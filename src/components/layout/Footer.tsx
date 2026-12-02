@@ -14,7 +14,6 @@ export function Footer({ locale, dict }: { locale: Locale; dict: Dictionary }) {
 
   const companyLinks = [
     { href: `/${locale}/about`, label: dict.nav.about },
-    { href: `/${locale}/modular`, label: dict.nav.modular },
     { href: `/${locale}/projects`, label: dict.nav.projects },
     { href: `/${locale}/contact`, label: dict.nav.contact },
   ];

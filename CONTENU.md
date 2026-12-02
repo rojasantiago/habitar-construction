@@ -9,46 +9,52 @@ miroir.
 ## L'entreprise, en fait vérifiables
 
 - **Habitar Construction** = 9377-7720 Québec inc., immatriculée le
-  **30 avril 2018** (NEQ 1173640773).
-- **Licence RBQ 5763-1392-01**, catégorie *entrepreneur spécialisé*,
-  14 sous-catégories : excavation et terrassement, travaux d'emplacement,
-  petits ouvrages de béton, maçonnerie non structurale / marbre / céramique,
-  ouvrages métalliques, charpentes de bois, travaux de bois et plastique,
-  isolation-étanchéité-couvertures-revêtement extérieur, portes et fenêtres,
-  travaux de finition, équipements et produits spéciaux, armoires et
-  comptoirs usinés, installations spéciales ou préfabriquées,
-  intercommunication-téléphonie-surveillance.
+  **30 avril 2018** (NEQ 1173640773). Autres noms au registre : Construction
+  Habitar, Construction Marcelino.
+- **Licence RBQ 5763-1392-01**, valide (registre vérifié le 1er décembre 2026) :
+  - catégorie **entrepreneur général** : 1.2 Petits bâtiments,
+    1.3 Bâtiments de tout genre ;
+  - catégorie *entrepreneur spécialisé*, 14 sous-catégories : excavation et
+    terrassement, travaux d'emplacement, petits ouvrages de béton, maçonnerie
+    non structurale / marbre / céramique, ouvrages métalliques, charpentes de
+    bois, travaux de bois et plastique, isolation-étanchéité-couvertures-
+    revêtement extérieur, portes et fenêtres, travaux de finition, équipements
+    et produits spéciaux, armoires et comptoirs usinés, installations
+    spéciales ou préfabriquées, intercommunication-téléphonie-surveillance.
+- La licence **ne comprend pas 1.1.1 ni 1.1.2** (bâtiments résidentiels neufs
+  visés par un plan de garantie), et l'entreprise **n'est pas accréditée GCR**.
 - Adresse : 7146, boulevard Pie-IX, Montréal (Québec) H2A 2G4.
 - Entreprise **familiale** : fondée par le père, qui cumule plus de quinze
-  ans de chantier et reste en retrait pour conseiller ; son fils, chargé de
-  projet en construction, dirige maintenant les chantiers.
+  ans de chantier ; il est à la retraite, reste en retrait pour conseiller et
+  demeure le répondant de la licence. Son fils, chargé de projet en
+  construction, dirige maintenant les chantiers.
 
-## Interdit d'écrire
+## Entrepreneur général : permis
 
-Une demande de **licence d'entrepreneur général** est en traitement à la RBQ.
-Tant qu'elle n'est pas délivrée, ces mots ne doivent apparaître nulle part :
+Depuis le 1er décembre 2026, « entrepreneur général », « clé en main »,
+« un seul contrat », « une seule équipe du début à la fin » sont permis.
 
-- « entrepreneur général »
-- « clé en main »
-- « design build » (en plus de la licence, les plans relèvent d'un architecte
-  ou d'un ingénieur — ça ne s'offrira jamais seul)
-- « de A à Z », « on s'occupe de tout », « un seul contrat pour tout »
+Restent interdits :
+
+- **toute offre de construction résidentielle neuve** (maison, jumelé,
+  multiplex ou condo neufs) — sans 1.1.1 / 1.1.2 ni GCR, Habitar ne peut pas
+  en être l'entrepreneur. La construction clé en main est **commerciale** ; au
+  résidentiel, c'est de la **rénovation** et des agrandissements ;
+- les **maisons modulaires** : la page a été retirée pour la même raison ;
+- « design build » ou « de la conception à… » : les plans relèvent d'un
+  architecte ou d'un ingénieur. On construit « à partir des plans de vos
+  professionnels ».
 
 La Loi sur la protection du consommateur juge **l'impression générale** que
-dégage une page, pas seulement ses mots. Une page construite pour faire
-croire à une licence qu'on n'a pas est traitée comme une page qui la
-revendique — et se plaide plus mal, parce que l'intention se voit.
+dégage une page, pas seulement ses mots : une page qui laisse croire qu'on
+bâtit des maisons neuves est traitée comme une page qui le dit.
 
-## Interdit de démentir non plus
+## Ne pas démentir
 
-Symétriquement : **ne pas écrire que l'entreprise n'est pas entrepreneur
-général**, et ne pas ajouter de mise en garde du genre « la plomberie et
-l'électricité sont faites par d'autres ». Rien n'oblige à démentir ce qu'on
-n'a jamais prétendu, et ces phrases écartaient des clients qui reviendront
-dans quelques mois.
-
-C'est **la soumission écrite** qui fixe la portée exacte d'un contrat, pas la
-page d'accueil.
+**Ne pas ajouter de mise en garde** du genre « la plomberie et l'électricité
+sont faites par d'autres ». Un entrepreneur général coordonne ces métiers par
+des sous-traitants licenciés ; c'est **la soumission écrite** qui fixe la
+portée exacte d'un contrat, pas la page d'accueil.
 
 ## Rien qui ne soit prouvable
 
@@ -58,12 +64,12 @@ page d'accueil.
 - **`home.testimonials` reste vide** tant qu'un vrai client n'a pas accepté
   d'être cité **et nommé**. La section se masque toute seule quand le tableau
   est vide. Ne jamais inventer de citation ni de nom.
-- **`projects.items` reste vide** tant qu'il n'y a pas de photos des vrais
-  chantiers. Aucune image de banque ne doit être présentée comme une
-  réalisation, avec ou sans ville et superficie.
+- **`projects.items` ne contient que les photos des vrais chantiers**
+  d'Habitar (sous `public/realisations/`). Aucune image de banque ne doit être
+  présentée comme une réalisation.
 - **Aucune adhésion ni garantie** — Garantie GCR, membre APCHQ, assurance —
-  tant qu'elle n'est pas prouvée. La GCR ne couvre que le neuf et exige une
-  licence 1.1.1 ou 1.1.2 : elle ne s'applique pas ici.
+  tant qu'elle n'est pas prouvée. La GCR ne couvre que le résidentiel neuf et
+  exige une licence 1.1.1 ou 1.1.2 : Habitar n'en fait pas partie.
 - **Aucun chiffre de performance** inventé (projets complétés, taux de
   satisfaction, années d'expérience de l'entreprise).
 
@@ -88,34 +94,32 @@ Ces promesses ont été retirées parce qu'elles ne se tiennent pas :
 - être averti d'un imprévu **le jour même** — remplacé par des rencontres
   régulières avec le client et les sous-traitants ;
 - **mettre un prospect en contact avec d'anciens clients** — ça exige leur
-  consentement.
+  consentement ;
+- « assuré », « garanti », « qualité garantie » — rien de prouvé.
 
 La dernière des quatre étapes se termine sur la **satisfaction du client**,
 jamais sur la facture.
 
 ## Le ton
 
-- Des mots de client, pas le vocabulaire de la Régie. La liste des
-  sous-catégories a été retirée des pages exprès : elle faisait « spécialiste
-  qui récite les limites de son permis ». Le **numéro** de licence suffit à
-  rendre l'entreprise vérifiable.
+- Des mots de client, pas le vocabulaire de la Régie. Le **numéro** de
+  licence et la mention « entrepreneur général » suffisent ; pas de liste de
+  sous-catégories sur les pages.
 - Entreprise **familiale**, à taille humaine, bâtie par le bouche-à-oreille.
-- « Une équipe derrière votre projet », jamais « un seul responsable » — ça
-  faisait travailleur autonome.
+- « Une équipe derrière votre projet », jamais « un seul responsable » ni
+  « une seule personne responsable » — ça faisait travailleur autonome.
 - Le suivi de budget interne ne se met pas sur le site : ça ne regarde pas le
   client.
-- Ne pas faire peur. « Fondation au millimètre » et « ne pardonne pas
-  l'à-peu-près » ont été retirés : dire ce que la précision **rapporte**, pas
-  ce qu'elle exige.
+- Ne pas faire peur : dire ce que la précision **rapporte**, pas ce qu'elle
+  exige.
 
 ## Les trois services, dans cet ordre
 
-1. **Construction neuve**
-2. **Maisons modulaires** — annoncer honnêtement les limites (le volume hors
-   sol est contraint par le transport) autant que les avantages (échéancier,
-   coût, météo). Ne nommer **aucun** manufacturier : rien n'est signé.
-3. **Rénovation et transformation** — du réaménagement d'un intérieur à la
-   reprise complète à partir de la structure existante.
+1. **Gestion de projet**
+2. **Construction commerciale clé en main** — bâtiments et locaux
+   commerciaux, à partir des plans des professionnels du client.
+3. **Rénovation résidentielle et commerciale** — du réaménagement d'un
+   intérieur à la reprise complète à partir de la structure existante.
 
 ## Le site n'est pas public
 
@@ -128,9 +132,8 @@ Vercel (voir `src/proxy.ts`) :
 **Ne pas rendre le site public sans que le propriétaire le demande
 explicitement.**
 
-## Quand la licence générale arrivera
+## Si la licence change
 
-Le texte a été écrit pour que ce soit un ajout, pas une réécriture :
-« clé en main » et « entrepreneur général » deviendront permis, et le
-positionnement se met à jour en quelques minutes. Demander confirmation que
-la licence est **délivrée** avant de changer quoi que ce soit.
+Si Habitar obtient un jour 1.1.1 ou 1.1.2 et l'accréditation GCR, la
+construction résidentielle neuve pourra revenir. Demander confirmation au
+registre de la RBQ avant de changer quoi que ce soit.

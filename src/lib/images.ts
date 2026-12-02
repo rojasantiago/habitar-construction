@@ -33,8 +33,7 @@ const IDS = {
  *
  * A value beginning with "/" is one of our own photographs, already sized and
  * straightened under public/ — it is served as-is. Anything else is an
- * Unsplash id, kept for the illustrative photography on the service and
- * modular pages.
+ * Unsplash id, kept for the illustrative photography on the service pages.
  */
 export function img(id: string, w: number, q = 80): string {
   if (id.startsWith("/")) return id;

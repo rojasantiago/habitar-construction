@@ -1,5 +1,5 @@
 import Image from "next/image";
-import { CheckCircle2, Boxes, Home, Hammer, LucideIcon } from "lucide-react";
+import { CheckCircle2, ClipboardList, Building2, Hammer, LucideIcon } from "lucide-react";
 import type { Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/types";
 import { Container } from "@/components/ui/Container";
@@ -7,8 +7,8 @@ import { Button } from "@/components/ui/Button";
 import { Reveal } from "@/components/ui/Reveal";
 import { img } from "@/lib/images";
 
-// Un icone par service : construction neuve, modulaire, renovation majeure.
-const icons: LucideIcon[] = [Home, Boxes, Hammer];
+// Un icone par service : gestion de projet, construction commerciale, renovation.
+const icons: LucideIcon[] = [ClipboardList, Building2, Hammer];
 
 export function ServiceDetail({
   locale,

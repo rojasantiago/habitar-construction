@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { Home, Boxes, Hammer, ArrowUpRight } from "lucide-react";
+import { ClipboardList, Building2, Hammer, ArrowUpRight } from "lucide-react";
 import type { Locale } from "@/lib/i18n/config";
 import type { Dictionary } from "@/lib/i18n/types";
 import { Container } from "@/components/ui/Container";
@@ -8,8 +8,8 @@ import { SectionHeading } from "@/components/ui/SectionHeading";
 import { Reveal } from "@/components/ui/Reveal";
 import { img } from "@/lib/images";
 
-// Un icone par service : construction neuve, modulaire, renovation majeure.
-const icons = [Home, Boxes, Hammer];
+// Un icone par service : gestion de projet, construction commerciale, renovation.
+const icons = [ClipboardList, Building2, Hammer];
 
 export function ServicesOverview({
   locale,

@@ -2,19 +2,19 @@ import type { Dictionary } from "../types";
 
 /**
  * English mirror of fr.ts. Same rule applies: nothing is claimed here that
- * cannot be verified, and the words "general contractor" do not appear until
- * the Régie has issued that licence.
+ * cannot be verified. The licence carries general-contractor subclasses 1.2
+ * and 1.3 but not 1.1.1 or 1.1.2, and the company is not GCR-accredited, so
+ * the site offers no new residential construction.
  */
 const en: Dictionary = {
   meta: {
     titleSuffix: "Habitar Construction",
     defaultDescription:
-      "Habitar Construction — a family construction company serving Greater Montreal since 2018. New construction, modular homes and renovation. RBQ licence 5763-1392-01.",
+      "Habitar Construction — a general contractor in Greater Montreal: project management, turnkey commercial construction, residential and commercial renovation. A family company since 2018, RBQ licence 5763-1392-01.",
   },
   nav: {
     home: "Home",
     services: "Services",
-    modular: "Modular homes",
     projects: "Our work",
     about: "About",
     contact: "Contact",
@@ -22,7 +22,7 @@ const en: Dictionary = {
   },
   footer: {
     tagline:
-      "One licensed contractor for the site work, the structure, the envelope and the finishing of your project.",
+      "A general contractor for your residential renovations and commercial projects, from the first meeting to the handover of the keys.",
     ctaTitle: "Questions about your project? Let's talk.",
     servicesTitle: "Services",
     companyTitle: "Company",
@@ -43,20 +43,21 @@ const en: Dictionary = {
     rbqLicense: "RBQ licence: 5763-1392-01",
   },
   home: {
-    heroEyebrow: "Building contractor — Greater Montreal",
-    heroTitle: "From the ground up",
-    heroHighlight: "to the last coat.",
+    heroEyebrow: "General contractor — residential & commercial",
+    heroTitle: "Your project, delivered",
+    heroHighlight: "as promised.",
     heroSubtitle:
-      "New construction, modular homes and renovation across Greater Montreal. A family company since 2018, built on its clients' recommendations.",
+      "A written schedule, a clear estimate from the start, and a team that coordinates every trade from beginning to end. You always know where your job stands.",
     heroCtaPrimary: "Request a free estimate",
     heroCtaSecondary: "See our services",
-    heroTrust: "RBQ licence 5763-1392-01 · Family company since 2018",
+    heroTrust: "RBQ licence 5763-1392-01 · General contractor · Family company since 2018",
     trustBadges: [
       "RBQ licence 5763-1392-01",
+      "General contractor",
       "Family company since 2018",
-      "New construction",
-      "Modular homes",
-      "Renovation and conversion",
+      "Project management",
+      "Turnkey commercial construction",
+      "Residential and commercial renovation",
       "Recommended by word of mouth",
       "Free estimate",
       "Answered within 24 hours",
@@ -70,14 +71,14 @@ const en: Dictionary = {
       { value: "Envelope", label: "insulation, cladding, doors and windows" },
       { value: "Finishing", label: "tile, cabinets, countertops and touch-ups" },
     ],
-    servicesEyebrow: "What we do",
-    servicesTitle: "Three ways to build with us",
+    servicesEyebrow: "What we offer",
+    servicesTitle: "Complete services, one team",
     servicesSubtitle:
-      "Build new, set down a modular home, or transform what is already there.",
+      "From project management to turnkey construction, we coordinate every step to spare you the headaches.",
     whyEyebrow: "Why Habitar",
-    whyTitle: "Fewer hands, fewer grey areas",
+    whyTitle: "A reliable partner from the first shovel to the handover of the keys",
     whySubtitle:
-      "Most jobs go wrong at the seams: between the excavator and the concrete crew, between the roofer and the finisher. When both sides of a seam belong to the same contractor, the seam stops being your problem.",
+      "Most jobs go wrong at the seams: between the excavator and the concrete crew, between the roofer and the finisher. As general contractor, we coordinate every trade — the seam stops being your problem.",
     whyItems: [
       {
         title: "A family company",
@@ -139,43 +140,43 @@ const en: Dictionary = {
   },
   services: {
     heroEyebrow: "Our services",
-    heroTitle: "From bare ground to the last coat of paint",
+    heroTitle: "A general contractor for every stage of your project",
     heroSubtitle:
-      "Three ways to build with us: build new, set down a modular home, or transform what is already there.",
+      "Whether you need a project managed, a commercial space built or a renovation, Habitar Construction coordinates every trade under one roof.",
     list: [
       {
-        title: "New construction",
+        title: "Project management",
         description:
-          "We put the house up: the ground, the foundation, the framing, the roof, the envelope, the doors and windows, then all of the interior finishing. You get a clear written estimate, which we take the time to explain to you, and a schedule we hold to.",
+          "We take charge of your project's schedule, permits, professionals and trades, so it moves forward without unpleasant surprises and you never have to chase the information.",
         points: [
-          "Excavation, earthwork and foundation",
-          "Wood framing, roofing and metalwork",
-          "Insulation, weatherproofing and exterior cladding",
-          "Doors, windows, cabinets and interior finishing",
+          "Planning and estimating",
+          "Help with municipal permits",
+          "Coordination of professionals and trades",
+          "Schedule follow-up and regular meetings",
+        ],
+        imageId: "photo-1503387762-592deb58ef4e",
+      },
+      {
+        title: "Turnkey commercial construction",
+        description:
+          "Working from your professionals' plans, we build your commercial building or space through to the handover of the keys: one contract, and one team that coordinates every trade.",
+        points: [
+          "Commercial buildings",
+          "Commercial space fit-outs",
+          "Additions",
+          "One contract, one team from start to finish",
         ],
         imageId: "photo-1541888946425-d81bb19240f5",
       },
       {
-        title: "Modular homes",
+        title: "Residential and commercial renovation",
         description:
-          "The house leaves the factory closed in and insulated, then lands on your lot. The ground, the foundation, the crane assembly, the sealing of the joints and the finishing happen on site. It is faster, often cheaper, and the envelope comes out more consistent than one built in the open.",
+          "From reworking an interior through to starting over from the existing structure. We scale the work to what you are after and to what the building allows.",
         points: [
-          "Site preparation and foundation",
-          "Module placement and anchoring",
-          "Sealing the envelope and roof",
-          "Interior finishing to the client's choice",
-        ],
-        imageId: "photo-1600566753190-17f0baa2a6c3",
-      },
-      {
-        title: "Renovation and conversion",
-        description:
-          "From reworking an interior through to starting over from the existing structure. We scale the work to what you are after and to what the building allows — residential and commercial alike.",
-        points: [
-          "Reconfiguring and reworking interior spaces",
-          "Starting over from the existing structure",
+          "Kitchens, bathrooms and basements",
+          "Major renovations and complete conversions",
+          "Reworking commercial spaces",
           "Insulation, soundproofing, doors and windows",
-          "Residential and commercial",
         ],
         imageId: "photo-1600607687939-ce8a6c25118c",
       },
@@ -183,103 +184,6 @@ const en: Dictionary = {
     ctaTitle: "Have a project in mind?",
     ctaSubtitle:
       "Let's talk. We'll assess your project and propose a solution that fits your budget.",
-  },
-  modular: {
-    heroEyebrow: "Modular construction",
-    heroTitle: "The house is built in a factory. The site is ours.",
-    heroSubtitle:
-      "A modular home is built indoors, away from the weather, then delivered to your lot in sections. Everything that happens afterwards on site — the ground, the foundation, the assembly, the sealing, the finishing — is ours.",
-    introTitle: "How it works",
-    introParagraphs: [
-      "A modular home is not a mobile home. These are complete sections of a house — walls, floors, roof, insulation — built in a factory, then delivered and assembled on your lot.",
-    ],
-    introPoints: [
-      "Built indoors and dry: never exposed to rain or frost",
-      "Built to the Quebec Construction Code, like any other house",
-      "Checked at every stage in the plant, rather than by eye at the end of a job",
-      "Delivered in sections and assembled on a permanent foundation",
-      "A schedule that no longer depends on the weather",
-      "The ground, the foundation, the assembly and the finishing: that's us",
-    ],
-    galleryTitle: "What it looks like",
-    gallerySubtitle:
-      "Today's prefab is nothing like the catalogue bungalow: large openings, flat or low-slope roofs, wood and metal cladding.",
-    galleryNote:
-      "Illustrative images showing the style of contemporary modular construction. These are not projects built by Habitar Construction.",
-    gallery: [
-      { caption: "Simple volume, wood cladding", imageId: "photo-1600566753190-17f0baa2a6c3" },
-      { caption: "Large openings and a low-slope roof", imageId: "photo-1600585154340-be6161a56a0c" },
-      { caption: "Sections assembled on a foundation", imageId: "photo-1541888946425-d81bb19240f5" },
-      { caption: "Open interior finishing", imageId: "photo-1600566753086-00f18fb6b3ea" },
-    ],
-    stepsEyebrow: "Our role",
-    stepsTitle: "What we do on site",
-    stepsSubtitle:
-      "The factory delivers the modules. The five steps below happen on your lot, and our crews are the ones who carry them out.",
-    steps: [
-      {
-        title: "The ground",
-        description:
-          "Excavation, grading and site preparation. Delivering a module requires access for a long truck and a crane: that gets planned before anyone digs.",
-      },
-      {
-        title: "The foundation",
-        description:
-          "Footings, slab or light foundation, poured to the dimensions the factory provides. That is what makes the modules land perfectly, first time.",
-      },
-      {
-        title: "The assembly",
-        description:
-          "Sections craned into place, anchored, floors and walls joined. This is the day the house appears.",
-      },
-      {
-        title: "The sealing",
-        description:
-          "Joints between modules are insulated and made airtight and watertight, then the roof and exterior cladding are completed. This step decides how the house performs for the next thirty years.",
-      },
-      {
-        title: "The finishing",
-        description:
-          "Interior connections, tile, cabinets, countertops and touch-ups. This is the stage where the house stops being a module set on a foundation and becomes yours.",
-      },
-    ],
-    advantagesEyebrow: "Why modular",
-    advantagesTitle: "The advantages, and the limits",
-    advantages: [
-      {
-        title: "A shorter schedule",
-        description:
-          "The factory builds the house while we prepare the ground and the foundation. The two run in parallel instead of one after the other, which takes months off a conventional build.",
-      },
-      {
-        title: "Generally a lower cost",
-        description:
-          "A plant buys in volume, cuts to jigs and wastes far less material than a job site. It also never redoes work the rain got to. Those savings show up in the price.",
-      },
-      {
-        title: "Less weather risk",
-        description:
-          "The structure and insulation are never exposed to rain or frost before being closed in. In Quebec that exposure is what costs the most in rework — and it only shows after a few winters.",
-      },
-      {
-        title: "What is limited: the volume",
-        description:
-          "The constraints come from the above-ground structure. A module has to fit on a trailer and pass under the wires, so section widths, spans and certain roof shapes are bounded. You cannot draw just any geometry.",
-      },
-      {
-        title: "What is not: the finishes",
-        description:
-          "Cladding, flooring, tile, cabinets, countertops, colour and hardware are all adjusted to your taste. The range is more framed than on a conventional site, but wide enough that two houses of the same model do not look alike.",
-      },
-      {
-        title: "Measured quality",
-        description:
-          "Every module passes factory inspections before shipping, under the standards applicable in Quebec — station by station, rather than by eye at the end of a job.",
-      },
-    ],
-    ctaTitle: "Have a lot and a modular project in mind?",
-    ctaSubtitle:
-      "Let's talk about the land, the access and the foundation. That's where feasibility is decided, and the conversation is free.",
   },
   projects: {
     heroEyebrow: "Our work",
@@ -332,16 +236,16 @@ const en: Dictionary = {
     storyParagraphs: [
       "Habitar Construction is a family company. It was built by a tradesman with more than fifteen years on job sites who, for years, did all of it himself: the estimating, the work, the follow-up with clients.",
       "The company has been registered since April 2018 and has never advertised. Every new client came on the recommendation of an earlier one, which remains the one form of marketing you cannot buy. Our energy went into the result and the client's satisfaction rather than our own shop window — which is why we have more finished job sites behind us than photographs of them.",
-      "Today the next generation has stepped in. Site management has passed to a construction project manager trained on large Montreal job sites, while the founder stays in the background to advise. That is what lets Habitar take on more ambitious work than before, with the same standards on the build and a tighter grip on the budget.",
-      "What a project manager brings is how the site is kept: a budget built line by line before the first hammer swing, a written schedule, and every hour worked and every purchase recorded against the project file — not estimated at the end.",
-      "The company is incorporated as 9377-7720 Québec inc. and holds RBQ licence 5763-1392-01.",
+      "Today the next generation has stepped in. Site management has passed to a construction project manager trained on large Montreal job sites, while the founder stays in the background to advise. That is what lets Habitar act as a general contractor and take on more ambitious work than before, with the same standards on the build.",
+      "What a project manager brings is how the site is kept: a written schedule, regular meetings with you and with the trades, and every trade moving forward under one coordination.",
+      "The company is incorporated as 9377-7720 Québec inc. and holds RBQ licence 5763-1392-01, which includes the general contractor subclasses.",
     ],
     badgeValue: "2018",
     badgeLabel: "in business since",
     licenceEyebrow: "Verifiable",
     licenceTitle: "Our licence",
     licenceSubtitle:
-      "A construction company has to be licensed by the Régie du bâtiment du Québec. Here is our number — it is public, and nothing stops you from checking it before you trust us with anything.",
+      "A construction company has to be licensed by the Régie du bâtiment du Québec. Our licence includes the general contractor subclasses. Here is our number — it is public, and nothing stops you from checking it before you trust us with anything.",
     licenceNote:
       "Look it up in the Régie du bâtiment du Québec's register of licence holders. We are also on the Quebec enterprise register under number 1173640773, since 30 April 2018.",
     licenceItems: [],
@@ -350,7 +254,7 @@ const en: Dictionary = {
       {
         title: "Say what is",
         description:
-          "An honest estimate, even when the number disappoints. A surprise reported the day it happens, not on the final invoice.",
+          "An honest estimate, even when the number disappoints. A surprise discussed with you before going any further, not discovered on the final invoice.",
       },
       {
         title: "Write down what we say",
@@ -360,12 +264,12 @@ const en: Dictionary = {
       {
         title: "Own the seams",
         description:
-          "What costs a client most is whatever falls between two trades. We cover both sides of most of those seams ourselves, so that gap does not exist.",
+          "What costs a client most is whatever falls between two trades. As general contractor, we coordinate both sides of every seam, so that gap does not exist.",
       },
       {
         title: "Stay reachable",
         description:
-          "One project, one person accountable. You never explain your file twice.",
+          "A team that knows your whole file. You never explain your project twice.",
       },
     ],
     statsTitle: "The four stages of a job",
@@ -398,12 +302,12 @@ const en: Dictionary = {
       emailSubject: "Estimate request — Habitar Construction",
     },
     projectTypes: [
-      "Renovation and conversion",
-      "New construction — structure and envelope",
-      "Building envelope — roofing, cladding, windows",
-      "Site work, excavation and foundation",
       "Project management",
-      "Modular home",
+      "Turnkey commercial construction",
+      "Commercial space fit-out",
+      "Residential renovation",
+      "Commercial renovation",
+      "Addition",
       "Other",
     ],
     infoTitle: "Our details",

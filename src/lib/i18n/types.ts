@@ -6,7 +6,6 @@ export interface Dictionary {
   nav: {
     home: string;
     services: string;
-    modular: string;
     projects: string;
     about: string;
     contact: string;
@@ -80,29 +79,6 @@ export interface Dictionary {
       points: string[];
       imageId: string;
     }[];
-    ctaTitle: string;
-    ctaSubtitle: string;
-  };
-  /** Factory-built homes assembled on site — the work the licence already covers. */
-  modular: {
-    heroEyebrow: string;
-    heroTitle: string;
-    heroSubtitle: string;
-    introTitle: string;
-    introParagraphs: string[];
-    /** Les faits clés en liste, pour qui lit la page en diagonale. */
-    introPoints: string[];
-    galleryTitle: string;
-    gallerySubtitle: string;
-    galleryNote: string;
-    gallery: { caption: string; imageId: string }[];
-    stepsEyebrow: string;
-    stepsTitle: string;
-    stepsSubtitle: string;
-    steps: { title: string; description: string }[];
-    advantagesEyebrow: string;
-    advantagesTitle: string;
-    advantages: { title: string; description: string }[];
     ctaTitle: string;
     ctaSubtitle: string;
   };
