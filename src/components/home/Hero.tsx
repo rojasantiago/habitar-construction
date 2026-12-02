@@ -13,7 +13,7 @@ export function Hero({ locale, dict }: { locale: Locale; dict: Dictionary }) {
     <section className="relative flex min-h-[92vh] items-center overflow-hidden bg-navy-950">
       {/* Background photo */}
       <Image
-        src={img(IMAGES.glassBuilding, 2000)}
+        src={img(IMAGES.commercialStrip, 2000)}
         alt=""
         fill
         priority
